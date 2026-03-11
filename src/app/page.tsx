@@ -7,10 +7,12 @@ import { Contact } from "@/components/contact";
 import { Cta } from "@/components/cta";
 import { Footer } from "@/components/footer";
 import { WhatsappButton } from "@/components/whatsapp-button";
+import { JsonLd } from "@/components/json-ld";
 
 export default function Home() {
   return (
     <>
+      <JsonLd />
       <Header />
       <main>
         <Hero />

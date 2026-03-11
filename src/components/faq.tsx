@@ -64,6 +64,8 @@ export function Faq() {
                 onClick={() =>
                   setOpenIndex(openIndex === index ? null : index)
                 }
+                aria-expanded={openIndex === index}
+                aria-controls={`faq-answer-${index}`}
               >
                 <span className="pr-4 text-sm font-medium md:text-base">
                   {faq.question}
@@ -75,7 +77,7 @@ export function Faq() {
                 />
               </button>
               {openIndex === index && (
-                <div className="px-6 pb-5">
+                <div id={`faq-answer-${index}`} role="region" className="px-6 pb-5">
                   <p className="text-sm leading-relaxed text-muted-foreground">
                     {faq.answer}
                   </p>
